@@ -30,6 +30,7 @@ export default function NotesClient() {
     queryFn: () => fetchNotes(debouncedSearch, page),
     staleTime: 60_000,
     retry: 1,
+    placeholderData: (previousData) => previousData,
   });
 
   return (
